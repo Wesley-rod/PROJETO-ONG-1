@@ -1,0 +1,39 @@
+/* Variáveis globais definidas no seletor :root */
+:root {
+
+    --cor-primaria: #4CAF50;
+    --cor-secundaria: #FFC107;
+    --cor-acento: #03A9F4;
+    --cor-erro: #F44336;
+    --cor-sucesso: #8BC34A;
+    --cor-neutra-clara: #F8F8F8;
+    --cor-neutra-media: #CCCCCC;
+    --cor-neutra-escura: #333333;
+
+    /* 2. Tipografia (5 tamanhos min.) */
+    --fonte-principal: 'Arial', sans-serif;
+    --tamanho-h1: 3.5rem;   /* 56px */
+    --tamanho-h2: 2.5rem;   /* 40px */
+    --tamanho-h3: 1.75rem;  /* 28px */
+    --tamanho-paragrafo: 1rem; /* 16px */
+    --tamanho-pequeno: 0.875rem; /* 14px */
+
+    /* 3. Sistema de Espaçamento Modular (8px base) */
+    --espacamento-xs: 0.5rem;  /* 8px */
+    --espacamento-sm: 1rem;    /* 16px */
+    --espacamento-md: 1.5rem;  /* 24px */
+    --espacamento-lg: 2rem;    /* 32px */
+    --espacamento-xl: 3rem;    /* 48px */
+    --espacamento-xxl: 4rem;   /* 64px */
+}
+
+/* Exemplo de uso: */
+body {
+    background-color: var(--cor-neutra-clara);
+    color: var(--cor-neutra-escura);
+    font-family: var(--fonte-principal);
+}
+h1 {
+    font-size: var(--tamanho-h1);
+    color: var(--cor-primaria);
+}
