@@ -1,0 +1,107 @@
+header {
+    background-image: linear-gradient(45deg, #c9d155, #b16f0d);
+    padding: 20px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 3px;
+}
+
+header li {
+    display: inline;
+    margin: 0 15px;
+}
+
+header a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+header a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+/* Cabeçalho */
+
+body {
+    background-image: linear-gradient(45deg, #c9d155, #b16f0d);
+    font-family: 'Verdana', sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    color: #333333;
+}
+
+p {
+    color: #777676;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+main>section> p {
+    text-shadow: #333333;
+
+}
+
+p, h2, h3 {
+    margin: 20px;
+}
+
+h2, h3 {
+    text-shadow: 1px 1px 3px rgb(0, 0, 0);
+}
+
+article {
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    background-color: #fafafa;
+}
+
+main>section, main>article {
+    max-width: 800px;
+    margin: auto;
+}
+
+main>section>article {
+    background-image: url('/code/ATIVIDADE 2/imagens/cachorro-e-gato.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+    padding: 30px;
+    color: white;
+    position: relative;
+}
+
+article::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 1);
+    z-index: -1;
+    border-radius: 10px;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #3f3f3f;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    width: 100%;
+    bottom: 0;
+    font-size: 14px;
+    color: #777777;
+}
